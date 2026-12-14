@@ -1,0 +1,2 @@
+# Copier en « local.properties » et indiquer le chemin du SDK Android (ou définir ANDROID_HOME).
+sdk.dir=/chemin/vers/android-sdk

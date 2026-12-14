@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+if [ -d /run/systemd/system ]; then
+    systemctl daemon-reload >/dev/null 2>&1 || true
+fi
+if [ "$1" = "purge" ]; then
+    rm -rf /var/lib/mapac
+    rm -f /etc/mapac/premiers-identifiants.txt
+    rmdir /etc/mapac 2>/dev/null || true
+    if getent passwd mapac >/dev/null; then
+        deluser --system mapac >/dev/null 2>&1 || true
+    fi
+    if getent group mapac >/dev/null; then
+        delgroup --system mapac >/dev/null 2>&1 || true
+    fi
+fi
+exit 0

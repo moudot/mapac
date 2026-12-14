@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Logo Ma PAC : maison blanche, flamme jaune (chauffage) et goutte violette (eau chaude). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <group android:scaleX="0.82" android:scaleY="0.82" android:pivotX="54" android:pivotY="56">
+        <path android:fillColor="#FFFFFF" android:pathData="M66,30 L72,30 L72,42 L66,36.8 Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M54,26 L83.5,51.5 C85.2,53 84.2,56 82,56 L77,56 L77,77 C77,80.3 74.3,83 71,83 L37,83 C33.7,83 31,80.3 31,77 L31,56 L26,56 C23.8,56 22.8,53 24.5,51.5 Z" />
+        <path android:fillColor="#FFC20E" android:pathData="M47,77.5 C41,77.5 37.5,73 37.5,68 C37.5,62 42.5,59 43.5,52.5 C46.5,55 48,58.5 48,61.5 C49.6,60 50.6,58 50.8,55.5 C54.8,59 57,63.5 57,68 C57,73.4 53,77.5 47,77.5 Z" />
+        <path android:fillColor="#FFE58A" android:pathData="M47,75 C44,75 42.2,72.8 42.2,70.2 C42.2,67.5 44.5,65.8 45.5,62.8 C47.5,64.6 48.5,66.3 48.6,68 C49.6,67.2 50.3,66 50.5,64.6 C52,66 52,68.2 52,70.2 C52,72.9 50,75 47,75 Z" />
+        <path android:fillColor="#5A5AE6" android:pathData="M67,57.5 C67,57.5 60,65.5 60,70 C60,73.9 63.1,77 67,77 C70.9,77 74,73.9 74,70 C74,65.5 67,57.5 67,57.5 Z" />
+        <path android:fillColor="#FFC20E" android:pathData="M84,24 A4,4 0 1 1 83.99,24 Z" />
+    </group>
+</vector>

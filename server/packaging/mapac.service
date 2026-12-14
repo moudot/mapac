@@ -1,0 +1,23 @@
+[Unit]
+Description=Ma PAC - pilotage de la pompe à chaleur Ariston (serveur)
+Documentation=file:///usr/share/doc/mapac-server/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=mapac
+Group=mapac
+Environment=MAPAC_CONFIG=/etc/mapac/mapac.conf
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/mapac-server
+Restart=on-failure
+RestartSec=10
+UMask=0077
+NoNewPrivileges=yes
+# Durcissement supplémentaire (namespaces) : voir README, section « Durcissement ».
+# Il est fourni à part (/usr/share/doc/mapac-server/hardening.conf) car certains
+# conteneurs LXC non privilégiés sans « nesting » refusent les namespaces (erreur 226/NAMESPACE).
+
+[Install]
+WantedBy=multi-user.target

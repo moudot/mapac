@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Variante de TEST uniquement (jamais livrée) : même code que la release, plus une autorité de test pour joindre l'hôte de l'émulateur en HTTPS. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors><certificates src="system" /><certificates src="@raw/test_ca" /></trust-anchors>
+    </base-config>
+</network-security-config>

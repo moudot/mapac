@@ -1,0 +1,17 @@
+Package: mapac-server
+Version: @VERSION@
+Architecture: all
+Maintainer: Ma PAC <mapac@localhost>
+Section: misc
+Priority: optional
+Depends: python3 (>= 3.11), python3-aiohttp (>= 3.8), python3-argon2, python3-cryptography, tzdata, adduser
+Suggests: caddy | nginx, certbot, python3-certbot-nginx
+Installed-Size: @SIZE@
+Description: Ma PAC - serveur de pilotage d'une pompe à chaleur Ariston (Ariston NET)
+ Service systemd qui détient le compte Ariston NET (chiffré), applique les
+ scénarios de température à l'heure dite, surveille la pression du circuit
+ et relève la consommation. L'appli Android « Ma PAC » s'y connecte en HTTPS
+ (via un reverse proxy) après appairage par jeton.
+ .
+ Projet personnel non affilié à Ariston. Client Ariston inspiré de
+ python-ariston-api (licence MIT).

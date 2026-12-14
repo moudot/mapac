@@ -1,0 +1,132 @@
+{
+ "configured": true,
+ "year": 2026,
+ "months": [
+  {
+   "month": "2026-01",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-02",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-03",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-04",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-05",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-06",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-07",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-08",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-09",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-10",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-11",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  },
+  {
+   "month": "2026-12",
+   "kwh": 0.0,
+   "energy_eur": 0.0,
+   "subscription_eur": 12.5,
+   "total_eur": 12.5,
+   "by_category": {},
+   "kwh_without_tariff": 0.0,
+   "estimated": false
+  }
+ ],
+ "kwh": 0.0,
+ "energy_eur": 0.0,
+ "subscription_eur": 150.0,
+ "total_eur": 150.0,
+ "by_category": {},
+ "estimated": false
+}

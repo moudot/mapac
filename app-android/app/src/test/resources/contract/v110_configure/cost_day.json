@@ -1,0 +1,11 @@
+{
+ "configured": true,
+ "date": "2026-12-11",
+ "tariff": "Ancien tarif",
+ "hours": [],
+ "energy_eur": 0.0,
+ "kwh": 0.0,
+ "kwh_without_tariff": 0.0,
+ "estimated": false,
+ "note": "Coût de l'énergie seule (abonnement : voir le mois), sur la base de kWh horaires estimés."
+}

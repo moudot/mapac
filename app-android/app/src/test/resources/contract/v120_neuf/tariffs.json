@@ -1,0 +1,11 @@
+{
+ "configured": false,
+ "message": "tarif non configuré",
+ "current_id": null,
+ "category_labels": {
+  "pleines": "Heures pleines",
+  "creuses": "Heures creuses",
+  "vertes": "Heures vertes"
+ },
+ "tariffs": []
+}

@@ -1,0 +1,30 @@
+{
+ "scenarios": [
+  {
+   "id": 1,
+   "name": "Semaine",
+   "enabled": true,
+   "days": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "plages": [
+    {
+     "start": 390,
+     "end": 480,
+     "temp": 20.0
+    },
+    {
+     "start": 1080,
+     "end": 1320,
+     "temp": 21.0
+    }
+   ]
+  }
+ ],
+ "overlaps": [],
+ "default_temp": 17.0
+}

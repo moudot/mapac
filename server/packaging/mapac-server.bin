@@ -1,0 +1,4 @@
+#!/usr/bin/python3
+import sys
+from mapac_server.server import main
+sys.exit(main())

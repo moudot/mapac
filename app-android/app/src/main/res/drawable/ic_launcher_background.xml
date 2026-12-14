@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fond du logo Ma PAC : violet de la charte, halo plus clair. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#5A5AE6" android:pathData="M0,0h108v108h-108z" />
+    <path android:fillColor="#6B6BF0" android:pathData="M54,8 A46,46 0 1 1 53.99,8 Z" />
+    <path android:fillColor="#4848D2" android:pathData="M0,84 C30,74 70,98 108,80 L108,108 L0,108 Z" />
+</vector>

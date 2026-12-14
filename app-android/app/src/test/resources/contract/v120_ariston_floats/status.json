@@ -1,0 +1,87 @@
+{
+ "ariston_configured": true,
+ "installation": {
+  "gw": "F0AD4E0A1B2C",
+  "name": "Maison",
+  "zones": [
+   {
+    "num": 1,
+    "name": "Séjour"
+   }
+  ],
+  "zone": 1,
+  "hp": true
+ },
+ "state": {
+  "at": 1797015548.8308637,
+  "zone": 1,
+  "measured": 19.4,
+  "desired": 17.0,
+  "comfort": 17.0,
+  "economy": 16.0,
+  "comfort_min": 10.0,
+  "comfort_max": 30.0,
+  "comfort_step": 0.5,
+  "zone_mode": 0.0,
+  "zone_mode_options": [
+   0.0,
+   1.0,
+   2.0,
+   3.0
+  ],
+  "heat_request": true,
+  "plant_mode": 1.0,
+  "plant_mode_options": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0
+  ],
+  "pressure": 1.6,
+  "outside": 6.5,
+  "dhw": 48.0,
+  "dhw_storage": 51.5,
+  "zone_mode_text": "Arrêt",
+  "plant_mode_text": "Hiver",
+  "plant_off_supported": true
+ },
+ "pressure_state": "ok",
+ "settings": {
+  "default_temp": 17.0,
+  "pressure_min": 1.0,
+  "pressure_max": 2.5,
+  "pressure_interval_min": 15,
+  "energy_enabled": true
+ },
+ "effective": {
+  "temp": 17.0,
+  "source": "scenario",
+  "next_at": 1797053400.0,
+  "next_temp": 20.0
+ },
+ "override": null,
+ "power": {
+  "off": false,
+  "heating": true,
+  "dhw": true,
+  "plant_mode": 1.0,
+  "plant_mode_text": "Hiver",
+  "combinations": {
+   "chauffage+eau_chaude": true,
+   "chauffage+sans_eau_chaude": true,
+   "sans_chauffage+eau_chaude": true,
+   "sans_chauffage+sans_eau_chaude": true
+  },
+  "scope": null
+ },
+ "rate_limit": {
+  "blocked_until": null
+ },
+ "retry": null,
+ "overlaps": [],
+ "server_time": 1797015548.9622643,
+ "timezone": "Europe/Paris"
+}

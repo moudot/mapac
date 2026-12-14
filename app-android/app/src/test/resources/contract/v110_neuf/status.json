@@ -1,0 +1,26 @@
+{
+ "ariston_configured": false,
+ "installation": null,
+ "state": null,
+ "pressure_state": "ok",
+ "settings": {
+  "default_temp": 17.0,
+  "pressure_min": 1.0,
+  "pressure_max": 2.5,
+  "pressure_interval_min": 15,
+  "energy_enabled": true
+ },
+ "effective": null,
+ "override": null,
+ "power": {
+  "off": false,
+  "scope": null
+ },
+ "rate_limit": {
+  "blocked_until": null
+ },
+ "retry": null,
+ "overlaps": [],
+ "server_time": 1797015561.9906068,
+ "timezone": "Europe/Paris"
+}

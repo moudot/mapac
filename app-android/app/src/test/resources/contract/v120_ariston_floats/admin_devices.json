@@ -1,0 +1,28 @@
+{
+ "devices": [
+  {
+   "id": "dJ-g7pwvUOt-VkzhyFy9hQ",
+   "name": "contrat",
+   "created_at": 1797015545.3193383,
+   "last_seen": 1797015545.3193383,
+   "revoked": false,
+   "current": false
+  },
+  {
+   "id": "A9RJgFJkfxleZIskuFSdow",
+   "name": "seed",
+   "created_at": 1797015545.5974464,
+   "last_seen": 1797015545.5974464,
+   "revoked": false,
+   "current": false
+  },
+  {
+   "id": "tIBwmdXiVaSwVfIuXEpjAw",
+   "name": "contrat",
+   "created_at": 1797015548.9018686,
+   "last_seen": 1797015548.9018686,
+   "revoked": false,
+   "current": true
+  }
+ ]
+}

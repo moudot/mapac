@@ -1,0 +1,25 @@
+{
+ "configured": true,
+ "last_test_ok": true,
+ "last_test_at": 1797015547.828377,
+ "message": "Connecté",
+ "plants": [
+  {
+   "gw": "F0AD4E0A1B2C",
+   "name": "Maison",
+   "sys": 3
+  }
+ ],
+ "installation": {
+  "gw": "F0AD4E0A1B2C",
+  "name": "Maison",
+  "zones": [
+   {
+    "num": 1,
+    "name": "Séjour"
+   }
+  ],
+  "zone": 1,
+  "hp": true
+ }
+}

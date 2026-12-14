@@ -1,0 +1,9 @@
+{
+ "user": {
+  "id": 1,
+  "username": "superadmin",
+  "role": "superadmin",
+  "disabled": false,
+  "must_change_password": false
+ }
+}

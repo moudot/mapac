@@ -1,0 +1,14 @@
+# /etc/caddy/Caddyfile — remplace pac.example.fr par ton nom de domaine.
+# Caddy obtient et renouvelle seul le certificat Let's Encrypt (ports 80 et 443 joignables).
+pac.example.fr {
+	encode gzip
+	reverse_proxy 127.0.0.1:8765
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+	log {
+		# pas de journal d'accès détaillé : les en-têtes Authorization ne sont jamais journalisés par Caddy
+		output discard
+	}
+}

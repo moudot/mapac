@@ -1,0 +1,33 @@
+#!/bin/sh
+set -e
+
+if [ "$1" = "configure" ]; then
+    if ! getent passwd mapac >/dev/null; then
+        adduser --system --group --home /var/lib/mapac --no-create-home \
+                --gecos "Ma PAC" --shell /usr/sbin/nologin mapac >/dev/null
+    fi
+    install -d -o mapac -g mapac -m 0750 /var/lib/mapac
+    chown root:mapac /etc/mapac /etc/mapac/mapac.conf
+    chmod 0750 /etc/mapac
+    chmod 0640 /etc/mapac/mapac.conf
+    python3 -m compileall -q /usr/lib/python3/dist-packages/mapac_server >/dev/null 2>&1 || true
+
+    # vérification sous le compte mapac (la base reste à lui), avant le démarrage du service
+    if ! runuser -u mapac -- mapac-admin status 2>/dev/null | grep -q "Initialisé : oui"; then
+        # Les identifiants ne sont PAS générés ici : la sortie d'apt est copiée dans
+        # /var/log/apt/term.log. Ils s'affichent une seule fois avec la commande ci-dessous.
+        echo ""
+        echo "Ma PAC est installé. Étape suivante (une seule fois) :"
+        echo "    sudo mapac-admin init"
+        echo "Elle affiche le jeton d'appairage et le mot de passe du super admin."
+        echo ""
+    fi
+    if [ -d /run/systemd/system ]; then
+        systemctl daemon-reload >/dev/null || true
+        systemctl enable mapac.service >/dev/null 2>&1 || true
+        # restart (et non try-restart) : démarre aussi un service arrêté avant la mise à jour, et remplace l'ancien processus
+        systemctl restart mapac.service || echo "Avertissement : le service mapac n'a pas pu démarrer (voir : systemctl status mapac)"
+    fi
+
+fi
+exit 0

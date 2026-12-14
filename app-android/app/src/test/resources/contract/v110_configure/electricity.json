@@ -1,0 +1,8 @@
+{
+ "date": "2026-12-11",
+ "unit": "kWh",
+ "hours": [],
+ "total_kwh": 0,
+ "estimated": false,
+ "note": "Électricité horaire estimée : Ariston ne fournit que des totaux par 2 h, répartis sur chaque heure au prorata de l'énergie thermique (50/50 si elle est nulle). Les totaux par 2 h et par jour sont exacts."
+}

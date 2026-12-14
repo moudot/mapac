@@ -1,0 +1,11 @@
+{
+ "configured": true,
+ "month": "2026-12",
+ "kwh": 0.0,
+ "energy_eur": 0.0,
+ "subscription_eur": 12.5,
+ "total_eur": 12.5,
+ "kwh_without_tariff": 0.0,
+ "estimated": false,
+ "days": []
+}

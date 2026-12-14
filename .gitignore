@@ -1,0 +1,43 @@
+# Clés de signature et propriétés locales (NE JAMAIS committer)
+*.jks
+*.keystore
+*.p12
+*.pem
+!app-android/app/src/releaseTest/res/raw/test_ca.pem
+keystore*.properties
+!keystore.properties.example
+local.properties
+secret.key
+premiers-identifiants.txt
+
+# Secrets / données
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+.env
+.env.*
+
+# Sorties de build
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+dist/
+out/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv*/
+.venv/
+captures/
+
+# Paquets et binaires livrés
+*.apk
+*.aab
+*.deb
+
+# Journaux
+*.log
+logs/

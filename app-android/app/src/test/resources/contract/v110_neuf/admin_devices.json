@@ -1,0 +1,12 @@
+{
+ "devices": [
+  {
+   "id": "34MKBCR2B4c4MY-qEPY1hw",
+   "name": "contrat",
+   "created_at": 1797015561.7958643,
+   "last_seen": 1797015561.7958643,
+   "revoked": false,
+   "current": true
+  }
+ ]
+}

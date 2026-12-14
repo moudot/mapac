@@ -1,0 +1,52 @@
+{
+ "devices": [
+  {
+   "id": "34MKBCR2B4c4MY-qEPY1hw",
+   "name": "contrat",
+   "created_at": 1797015561.7958643,
+   "last_seen": 1797015561.7958643,
+   "revoked": false,
+   "current": false
+  },
+  {
+   "id": "H2ITIXELvYpwo3_aQGatnw",
+   "name": "seed",
+   "created_at": 1797015562.0493424,
+   "last_seen": 1797015562.0493424,
+   "revoked": false,
+   "current": false
+  },
+  {
+   "id": "iPw2DktuViT8Nujl_4N2Sg",
+   "name": "contrat",
+   "created_at": 1797015565.3260925,
+   "last_seen": 1797015565.3260925,
+   "revoked": false,
+   "current": false
+  },
+  {
+   "id": "RHW5KOZEzPINJv7dsykCSQ",
+   "name": "contrat",
+   "created_at": 1797015578.382394,
+   "last_seen": 1797015578.382394,
+   "revoked": false,
+   "current": false
+  },
+  {
+   "id": "S5oxj2oSqVtr-v6zN3SJxg",
+   "name": "contrat",
+   "created_at": 1797015583.4684346,
+   "last_seen": 1797015583.4684346,
+   "revoked": false,
+   "current": false
+  },
+  {
+   "id": "9aOzBCKjVc4T_611til_-A",
+   "name": "contrat",
+   "created_at": 1797015589.1999166,
+   "last_seen": 1797015589.1999166,
+   "revoked": false,
+   "current": true
+  }
+ ]
+}

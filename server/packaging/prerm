@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+if [ -d /run/systemd/system ]; then
+    if [ "$1" = "remove" ]; then
+        systemctl disable --now mapac.service >/dev/null 2>&1 || true
+    else
+        systemctl stop mapac.service >/dev/null 2>&1 || true
+    fi
+fi
+find /usr/lib/python3/dist-packages/mapac_server -name __pycache__ -type d -prune -exec rm -rf {} + 2>/dev/null || true
+exit 0
