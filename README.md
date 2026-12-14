@@ -1,6 +1,11 @@
 # Ma PAC
 
-Projet personnel de pilotage d'une pompe à chaleur Ariston (Ariston NET), non affilié à Ariston.
+> **Projet « vibe codé »** : tout le code (serveur, appli Android, scripts, documentation) a été écrit avec l'aide
+> d'une IA, puis testé (tests automatisés avec un faux serveur Ariston, essais sur émulateur). Projet personnel,
+> fourni tel quel : relis le code avant de l'exposer sur Internet. Non affilié à Ariston.
+
+Ma PAC sert à piloter et suivre une pompe à chaleur Ariston (Ariston NET) depuis son téléphone, via un petit serveur
+que l'on héberge soi-même.
 
 - **`server/`** : serveur `mapac-server` 1.2.8 (Python ≥ 3.11, service systemd, paquet Debian `.deb`).
   Il détient le compte Ariston NET (chiffré), applique les scénarios de température, surveille la pression
@@ -9,6 +14,49 @@ Projet personnel de pilotage d'une pompe à chaleur Ariston (Ariston NET), non a
 - **`app-android/`** : appli Android « Ma PAC » 1.2.9 (Kotlin, Jetpack Compose, `fr.mapac.app`, Android 8.0+).
   Elle ne parle qu'au serveur, en HTTPS via un nom de domaine, après appairage par jeton puis connexion.
   Historique des versions : [`app-android/ETAT.md`](app-android/ETAT.md).
+
+## Utilité
+
+**Objectif** : piloter et suivre sa PAC Ariston depuis une appli à soi, hébergée chez soi, sans passer par l'appli
+officielle pour l'usage quotidien : consignes et programmes horaires, marche/arrêt, et suivi de la consommation
+électrique avec son coût réel selon son contrat. Le serveur interroge le cloud Ariston NET (avec le compte du
+propriétaire) ; l'appli, elle, ne parle jamais à Ariston, seulement à ton serveur, et plusieurs personnes du foyer
+peuvent avoir chacune leur compte.
+
+**Ce que l'on peut faire**
+
+- **Accueil** : températures intérieure, eau chaude (ballon) et extérieure avec leurs consignes, pression du circuit,
+  état du chauffage et de l'eau chaude ; actualisation à l'ouverture, au retour sur l'appli et chaque minute.
+- **Passage en manuel** : fixer une consigne de chauffage, puis choisir sa durée : « Jusqu'au prochain changement »
+  (retour au programme à la prochaine plage), « Jusqu'à… » (heure choisie, jusqu'à 7 jours) ou « Jusqu'à nouvel ordre » ;
+  « Reprendre le programme » à tout moment.
+- **Marche / arrêt** du chauffage et de l'eau chaude, indépendamment l'un de l'autre.
+- **Scénarios** : programmes horaires de température plage par plage, propres à chaque jour de la semaine, avec vue
+  « semaine » colorée par température ; créer, modifier, dupliquer, activer/désactiver, copier un jour vers d'autres.
+- **Conso** : électricité par heure (chauffage et eau chaude), répartie en heures pleines / creuses / vertes, coût du
+  jour, du mois et de l'année avec le détail par catégorie ; graphe agrandissable, détail d'une heure au toucher ;
+  bouton « Relever maintenant » (au plus un relevé toutes les 5 min).
+- **Offre d'électricité** : prix et plages horaires de son contrat (heures pleines, creuses, vertes), versionnés par
+  date d'effet pour que l'historique garde les anciens prix.
+- **Alertes** : notifications Android (pression du circuit basse ou haute puis revenue à la normale, consigne non appliquée
+  après plusieurs essais), relevées toutes les 15 min.
+- **Administration** : compte Ariston (stocké chiffré sur le serveur, jamais renvoyé), utilisateurs et rôles
+  (super admin, admin, utilisateur), appareils appairés (révocation).
+- **Sécurité** : HTTPS obligatoire, appairage de chaque téléphone par jeton puis connexion par compte, mots de passe
+  hachés (argon2) ; l'appli ne contient aucun identifiant Ariston.
+
+## Captures d'écran
+
+Captures de l'appli 1.2.9 sur un émulateur Android, reliée à un serveur Ma PAC local et à un **simulateur** Ariston
+(jamais la vraie API), avec des données fictives (compte « demo »).
+
+| Accueil | Passage en manuel | Scénarios |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-accueil.png" width="240" alt="Accueil : températures et passage en manuel"> | <img src="docs/screenshots/02-passage-en-manuel.png" width="240" alt="Consigne manuelle active jusqu'au prochain changement"> | <img src="docs/screenshots/03-scenarios.png" width="240" alt="Programmes horaires de la semaine"> |
+
+| Conso | Réglages | Offre d'électricité |
+|:---:|:---:|:---:|
+| <img src="docs/screenshots/04-conso.png" width="240" alt="Consommation, coût et électricité par heure"> | <img src="docs/screenshots/05-reglages.png" width="240" alt="Réglages d'administration"> | <img src="docs/screenshots/06-offre-electricite.png" width="240" alt="Offre heures pleines / creuses"> |
 
 ## Construire le .deb du serveur
 
@@ -49,6 +97,11 @@ cd app-android
 ```
 
 ## Signer l'APK
+
+Les **releases GitHub** sont signées avec une clé dédiée à ce dépôt (`CN=Ma PAC GitHub`, empreinte SHA-256 du
+certificat : `f089f01f639a23b90f5a3a69048be386ed4bc61207f60b951bc183d746f28b99`). Cette clé privée n'est pas dans le
+dépôt : **pour builder ta propre APK, il te faut ta propre clé** (une APK signée avec une autre clé ne s'installe pas
+par-dessus celle d'une release : désinstalle d'abord l'ancienne).
 
 1. Créer une clé de signature (une seule fois, à conserver précieusement : sans elle, impossible de mettre
    l'appli à jour par-dessus une version installée) :
